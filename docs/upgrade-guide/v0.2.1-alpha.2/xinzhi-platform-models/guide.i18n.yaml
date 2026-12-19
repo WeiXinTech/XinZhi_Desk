@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.1-alpha.2/xinzhi-platform-models/guide.md
+/:
+  en: 9ef6ced25e350cc3
+  zh: 81a838c528633140
+/xinzhi-desktop-uses-platform-models:
+  en: 47c4f22cb0b6232b
+  zh: c76877566db4cc24
+/xinzhi-desktop-uses-platform-models/change:
+  en: 73149b8733c94337
+  zh: 88275694c28c2ba5
+/xinzhi-desktop-uses-platform-models/migration:
+  en: de6cdb38681b751c
+  zh: da5ad317468d11e0

@@ -1,0 +1,8 @@
+本轮运行失败请先登录心织，再重试此请求。ACCOUNT_SIGN_IN_REQUIRED
+任务已停止本轮任务已因退出心织而停止。ACCOUNT_SIGNED_OUT
+任务已停止应用在本轮任务结束前退出，本轮已停止；未完成的工具调用结果未知。
+本轮运行失败当前额度不足，请检查个人额度或联系企业管理员。QUOTA
+本轮运行失败当前额度不足，请检查个人额度或联系企业管理员。ACCOUNT_QUOTA
+本轮运行失败账号鉴权失败，请重新登录心织。AUTH
+本轮运行失败server-safe-messageSCOPE_DENIED
+本轮运行失败server-safe-message

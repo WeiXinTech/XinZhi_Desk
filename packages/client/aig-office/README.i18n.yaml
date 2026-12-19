@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/aig-office/README.md
+/:
+  en: b2cf6b9069a1a970
+  zh: 3868079ee77ccfe6
+/deepseek-ai-dsh-client-aig-office:
+  en: a2f13746bc2b50ba
+  zh: 5f2999a5e29c8612
+/deepseek-ai-dsh-client-aig-office/summary:
+  en: a9a6dbb8976c5bca
+  zh: be8fedd4833424d9
+/deepseek-ai-dsh-client-aig-office/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 75f067b4c4218355
+/deepseek-ai-dsh-client-aig-office/use-this-package:
+  en: e48c4097ddff92ef
+  zh: 3bd9b64c430bab6d
+/deepseek-ai-dsh-client-aig-office/use-this-package/account-and-settings:
+  en: 15b8a52e139a8c72
+  zh: c194df634e2caa58
+/deepseek-ai-dsh-client-aig-office/use-this-package/brand-and-persona:
+  en: 30b7ea65cd2ddbfb
+  zh: 1e0d3d7381fb2c42
+/deepseek-ai-dsh-client-aig-office/understand-the-implementation:
+  en: 65ea2aed3008fe81
+  zh: 8e88d857a4ea72cf
+/deepseek-ai-dsh-client-aig-office/further-exploration:
+  en: 53ab031f3118e8de
+  zh: bec665d035efb7dc
+/deepseek-ai-dsh-client-aig-office/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-client-aig-office/model-experience/office-system-prompt:
+  en: df595f7bc8040a37
+  zh: c199ff10c6fd7421
+/deepseek-ai-dsh-client-aig-office/model-experience/office-system-prompt/what-the-model-sees:
+  en: 6173351cd9635b2e
+  zh: 7b17b42efd37245d
+/deepseek-ai-dsh-client-aig-office/model-experience/office-system-prompt/what-the-model-sees/persona-prefix-template:
+  en: b505745a0568c476
+  zh: f3a39d69256389aa
+/deepseek-ai-dsh-client-aig-office/model-experience/office-system-prompt/token-effect:
+  en: 84f368bd9f4112f7
+  zh: 260678c788c6aeef
+/deepseek-ai-dsh-client-aig-office/model-experience/office-system-prompt/kv-cache-effect:
+  en: 72161444e7b5dea0
+  zh: 9cad6aa0d405683f
+/deepseek-ai-dsh-client-aig-office/known-limitations-and-deferred-work:
+  en: 75c74895c663b585
+  zh: 8f0588358f4a1312
+/deepseek-ai-dsh-client-aig-office/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

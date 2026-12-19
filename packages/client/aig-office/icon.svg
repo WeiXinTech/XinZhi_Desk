@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>心织</title>
+  <rect width="64" height="64" rx="16" fill="#fff7ed"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 49 15 32C8 25 9 18 15 15S25 15 29 19L43 33" stroke="#3565d8" stroke-width="6"/>
+    <path d="M32 49 49 32C56 25 55 18 49 15S39 15 35 19L21 33" stroke="#fff7ed" stroke-width="10"/>
+    <path d="M32 49 49 32C56 25 55 18 49 15S39 15 35 19L21 33" stroke="#e98562" stroke-width="6"/>
+  </g>
+</svg>

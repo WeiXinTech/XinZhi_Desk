@@ -1,0 +1,27 @@
+- banner:
+  - navigation "会话层级": Use web_fetch to read https://source.exa
+  - text: 标准模式
+  - button "更多操作"
+  - button "打开右侧边栏"
+  - tablist:
+    - tab "对话" [selected]
+    - tab "轨迹"
+- text: Use web_fetch to read https://source.example.test/article. Report its outcome. {{clock}}
+- button "复制"
+- status: 已完成
+- button "已完成，用时 {{duration}}" [expanded]
+- button "已访问网页" [expanded]
+- text: 失败
+- 'button "网页获取 Error: XinZhi web API error (HTTP 403): 当前凭据未授权网页抓取，请按原流程重新授权心织；原有模型和搜索仍可用。"'
+- paragraph: Fetching requires XinZhi authorization. Existing model and search permissions remain available.
+- button "复制"
+- button "好的回答"
+- button "有问题的回答"
+- button "在新对话中分支"
+- text: {{clock}}
+- textbox "发消息或创建任务, / 调用指令, @ 文件或对话"
+- button "添加文件或调用指令"
+- button "访问模式，当前：工作区内修改": 工作区内修改
+- button "选择模型，当前 自动路由模型": 自动路由模型
+- button "发送消息" [disabled]
+- button "1 轮 2 步"

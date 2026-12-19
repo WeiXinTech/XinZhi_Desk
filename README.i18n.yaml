@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write README.md
+/xinzhi-desktop:
+  en: 850ac013a3f6d3c5
+  zh: 67f1b79763574a09
+/xinzhi-desktop/upstream:
+  en: 057c103e69d9c8b4
+  zh: 9525194dd703c5dd
+/xinzhi-desktop/development:
+  en: 8bf60adb9391b7f6
+  zh: 4c1113aaa3b22e14
+/xinzhi-desktop/release:
+  en: 7891a33c40d9fd47
+  zh: 940f54f930b0f0d2
+/xinzhi-desktop/community-and-support:
+  en: f51de6c6a7acd59b
+  zh: e9374294345ae8ab
+/xinzhi-desktop/license:
+  en: 262480ff05773873
+  zh: 0f8a6d8fae7bc1ba

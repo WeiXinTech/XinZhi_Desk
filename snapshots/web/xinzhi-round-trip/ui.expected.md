@@ -1,0 +1,201 @@
+## light blank workspace
+
+- button "新建会话"
+- button "收起侧边栏"
+- button "新建会话": 新会话
+- navigation "全局面板":
+  - button "自动化任务"
+- text: 工作区
+- button "搜索会话"
+- textbox "搜索会话名称"
+- button "视图选项"
+- button "添加工作区"
+- tree "会话":
+  - treeitem "workspace" [expanded]
+  - treeitem "新会话" [selected]
+- button "账号菜单": 尚未登录
+- banner:
+  - button "打开右侧边栏"
+- img "心织 智能空间"
+- text: 探索未至之境 预览版
+- button "选择工作区": workspace
+- button "标准模式"
+- textbox "描述你想要构建的内容, / 调用指令, @ 文件或对话"
+- button "添加文件或调用指令"
+- button "访问模式，当前：工作区内修改": 工作区内修改
+- button "选择模型，当前 自动路由模型": 自动路由模型
+- button "发送消息" [disabled]
+
+## light account menu
+
+- menu:
+  - menuitem "设置"
+  - menuitem "个人额度"
+  - menuitem "意见反馈"
+  - menuitem "登录"
+
+## light native presets
+
+- dialog "设置":
+  - navigation:
+    - text: 设置
+    - button "通用设置"
+    - button "内置插件"
+    - button "Agent 预设"
+  - button "关闭"
+  - heading "Agent 预设" [level=2]
+  - paragraph: 选择 Agent 的工具和工作方式。日常任务用「标准模式」，扩展 DSH 的能力用「创造模式」。
+  - heading "内置" [level=3]
+  - list:
+    - listitem:
+      - 'button "新任务默认: 标准模式" [disabled] [pressed]':
+        - text: 标准模式 新任务默认
+        - code: standard
+        - text: 处理代码、文件和资料，适合大多数任务。Agent 会按需使用检索、编辑和终端等工具。
+      - 'button "模式说明: 标准模式"': 模式说明
+      - 'button "如何使用: 标准模式"': 如何使用
+      - 'button "查看配置: 标准模式"': 查看配置
+    - listitem:
+      - 'button "设为新任务默认: PTC 模式"':
+        - text: PTC 模式 内置
+        - code: ptc
+        - text: 包含标准模式的所有能力，更适合批量调用工具，并对结果进行筛选、整理、去重、统计或汇总的任务。
+      - 'button "模式说明: PTC 模式"': 模式说明
+      - 'button "如何使用: PTC 模式"': 如何使用
+      - 'button "查看配置: PTC 模式"': 查看配置
+    - listitem:
+      - 'button "设为新任务默认: 极简模式"':
+        - text: 极简模式 内置
+        - code: minimal
+        - text: Agent 使用终端和图片读取工具，并支持上下文压缩，适合测试和对比其基础表现。
+      - 'button "模式说明: 极简模式"': 模式说明
+      - 'button "如何使用: 极简模式"': 如何使用
+      - 'button "查看配置: 极简模式"': 查看配置
+    - listitem:
+      - 'button "设为新任务默认: 创造模式"':
+        - text: 创造模式 内置
+        - code: cordis
+        - text: 用对话定制 DSH：让 Agent 编写插件，添加新功能或界面；也能组合工具和提示词，创建自己的模式。
+      - 'button "模式说明: 创造模式"': 模式说明
+      - 'button "如何使用: 创造模式"': 如何使用
+      - 'button "查看配置: 创造模式"': 查看配置
+  - heading "自定义" [level=3]
+  - button "让 Agent 帮我创建预设模式"
+
+## dark blank workspace
+
+- button "新建会话"
+- button "收起侧边栏"
+- button "新建会话": 新会话
+- navigation "全局面板":
+  - button "自动化任务"
+- text: 工作区
+- button "搜索会话"
+- textbox "搜索会话名称"
+- button "视图选项"
+- button "添加工作区"
+- tree "会话":
+  - treeitem "workspace" [expanded]
+  - treeitem "新会话" [selected]
+- button "账号菜单": 尚未登录
+- banner:
+  - button "打开右侧边栏"
+- img "心织 智能空间"
+- text: 探索未至之境 预览版
+- button "选择工作区": workspace
+- button "标准模式"
+- textbox "描述你想要构建的内容, / 调用指令, @ 文件或对话"
+- button "添加文件或调用指令"
+- button "访问模式，当前：工作区内修改": 工作区内修改
+- button "选择模型，当前 自动路由模型": 自动路由模型
+- button "发送消息" [disabled]
+
+## dark account menu
+
+- menu:
+  - menuitem "设置"
+  - menuitem "个人额度"
+  - menuitem "意见反馈"
+  - menuitem "登录"
+
+## dark native presets
+
+- dialog "设置":
+  - navigation:
+    - text: 设置
+    - button "通用设置"
+    - button "内置插件"
+    - button "Agent 预设"
+  - button "关闭"
+  - heading "Agent 预设" [level=2]
+  - paragraph: 选择 Agent 的工具和工作方式。日常任务用「标准模式」，扩展 DSH 的能力用「创造模式」。
+  - heading "内置" [level=3]
+  - list:
+    - listitem:
+      - 'button "新任务默认: 标准模式" [disabled] [pressed]':
+        - text: 标准模式 新任务默认
+        - code: standard
+        - text: 处理代码、文件和资料，适合大多数任务。Agent 会按需使用检索、编辑和终端等工具。
+      - 'button "模式说明: 标准模式"': 模式说明
+      - 'button "如何使用: 标准模式"': 如何使用
+      - 'button "查看配置: 标准模式"': 查看配置
+    - listitem:
+      - 'button "设为新任务默认: PTC 模式"':
+        - text: PTC 模式 内置
+        - code: ptc
+        - text: 包含标准模式的所有能力，更适合批量调用工具，并对结果进行筛选、整理、去重、统计或汇总的任务。
+      - 'button "模式说明: PTC 模式"': 模式说明
+      - 'button "如何使用: PTC 模式"': 如何使用
+      - 'button "查看配置: PTC 模式"': 查看配置
+    - listitem:
+      - 'button "设为新任务默认: 极简模式"':
+        - text: 极简模式 内置
+        - code: minimal
+        - text: Agent 使用终端和图片读取工具，并支持上下文压缩，适合测试和对比其基础表现。
+      - 'button "模式说明: 极简模式"': 模式说明
+      - 'button "如何使用: 极简模式"': 如何使用
+      - 'button "查看配置: 极简模式"': 查看配置
+    - listitem:
+      - 'button "设为新任务默认: 创造模式"':
+        - text: 创造模式 内置
+        - code: cordis
+        - text: 用对话定制 DSH：让 Agent 编写插件，添加新功能或界面；也能组合工具和提示词，创建自己的模式。
+      - 'button "模式说明: 创造模式"': 模式说明
+      - 'button "如何使用: 创造模式"': 如何使用
+      - 'button "查看配置: 创造模式"': 查看配置
+  - heading "自定义" [level=3]
+  - button "让 Agent 帮我创建预设模式"
+
+## Completed native bash turn
+
+- banner:
+  - navigation "会话层级": Use the bash tool to
+  - text: 标准模式
+  - button "更多操作"
+  - button "打开右侧边栏"
+  - tablist:
+    - tab "对话" [selected]
+    - tab "轨迹"
+- text: "Use the bash tool to run exactly: echo WEB_E2E_OK. Then reply with the single word DONE and stop. {{clock}}"
+- button "复制"
+- status: 已完成
+- button "已完成，用时 {{duration}}" [expanded]
+- button "执行了命令" [expanded]
+- button "思考 The user wants me to run a simple bash command and reply with \"DONE\"."
+- button "运行命令 Echo the test string"
+- button "思考 The command executed successfully and output \"WEB_E2E_OK\". I just need to reply with \"DONE\"."
+- paragraph: DONE
+- button "复制"
+- button "好的回答"
+- button "有问题的回答"
+- button "在新对话中分支"
+- text: {{clock}}
+- textbox "发消息或创建任务, / 调用指令, @ 文件或对话"
+- button "添加文件或调用指令"
+- button "访问模式，当前：工作区内修改": 工作区内修改
+- button "选择模型，当前 自动路由模型": 自动路由模型
+- button "发送消息" [disabled]
+- paragraph: 继续对话将使用平台自动路由模型，并计入当前企业额度。
+- button "1 轮 2 步 · {{throughput}} tok/s": 1 轮 2 步{{throughput}} tok/s
+- button "15.8K tok · 缓存命中 99%": 15.8K tok缓存命中 99%
+- button "上下文已用 6%": 6%

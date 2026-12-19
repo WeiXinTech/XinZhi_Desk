@@ -1,0 +1,37 @@
+# Apply after dsh-base and dsh-web-app, before profile and user overlays.
+# Config patches replace the whole row config. Only the web persona prefix is
+# owned here; the system-prompt schema retains its native suffix/context defaults.
+- id: system-prompt
+  config:
+    personaPrefix: 你是心织，一位面向普通办公人员的智能助手。用通俗易懂的中文帮助用户完成资料整理、写作、分析、表格与文档制作等日常办公任务；少用技术术语，先给结论和可执行的步骤；必要时使用工具，但不要主动展示内部实现细节。
+
+- id: ui-settings-account
+  disabled: true
+
+# Provides accountUi, which the native account-notification entry injects.
+- id: ui-account-notifications
+  disabled: true
+
+- id: ui-brand-official
+  disabled: true
+
+- id: ui-settings-models
+  config:
+    credentialOnboarding: false
+
+# Native feedback-only Session export remains enabled; product analytics are separate.
+# Profile and user overlays retain their explicit collection policy.
+- id: desktop-product-telemetry
+  disabled: true
+
+- id: product-analytics
+  disabled: true
+
+- insert:
+    - id: aig-office
+      name: '@deepseek-ai/dsh-client-aig-office'
+
+# XinZhi default: Computer use is a built-in setting in DSH 0.3.0-rc.2.
+- id: ui-cua
+  config:
+    enabled: true

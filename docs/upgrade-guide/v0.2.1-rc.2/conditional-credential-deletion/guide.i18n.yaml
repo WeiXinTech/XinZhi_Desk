@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.1-rc.2/conditional-credential-deletion/guide.md
+/:
+  en: 0a60b0d14f7df04c
+  zh: 62dcdd59ef3908fb
+/credential-deletion-checks-the-current-record-atomically:
+  en: 4ec2e479e7c6c1c7
+  zh: d70c18ef1e655c59
+/credential-deletion-checks-the-current-record-atomically/change:
+  en: 530c36b08f0b0d5e
+  zh: 210146c4b7a0f577
+/credential-deletion-checks-the-current-record-atomically/migration:
+  en: e87eff9b0bc89dec
+  zh: 8c348b81724bea6e

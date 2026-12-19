@@ -1,0 +1,8 @@
+version: 1
+scenario: xinzhi-web-api-errors
+profile: web
+composition: xinzhi-web
+recording: authored
+header:
+  class: xinzhi-web-api-errors
+  pin: true

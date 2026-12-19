@@ -1,0 +1,10 @@
+# Seeded from the native fresh-round-trip/session.v4.jsonl. This independent
+# owner refreshes its own Session, full prompt, schemas, and rendered UI.
+version: 1
+scenario: xinzhi-round-trip
+profile: web
+composition: xinzhi-web
+recording: authored
+header:
+  class: xinzhi-web
+  pin: true

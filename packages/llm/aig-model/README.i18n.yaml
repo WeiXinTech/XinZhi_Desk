@@ -1,0 +1,88 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/llm/aig-model/README.md
+/:
+  en: ccd4674bf5b3346f
+  zh: 507a8d401e9826a0
+/deepseek-ai-dsh-aig-model:
+  en: 734bfca2a3a97628
+  zh: c10a3702f62d4d8a
+/deepseek-ai-dsh-aig-model/summary:
+  en: 57ea88f27e3d52e6
+  zh: f7222bd4e9177b5b
+/deepseek-ai-dsh-aig-model/table-of-contents:
+  en: d61086ff87ff220a
+  zh: ad2107057cfe07d0
+/deepseek-ai-dsh-aig-model/use-this-package:
+  en: bbff250eba0f1b89
+  zh: b20a47f82d8ab6e0
+/deepseek-ai-dsh-aig-model/use-this-package/install-into-a-profile:
+  en: b504544343fb18ee
+  zh: cf163f3eac56a451
+/deepseek-ai-dsh-aig-model/use-this-package/what-you-get:
+  en: 03a3c1a6a5eea7a7
+  zh: 170a214a90a438a3
+/deepseek-ai-dsh-aig-model/use-this-package/model-configuration:
+  en: 19ba9cf305bfc632
+  zh: d334289e325b642f
+/deepseek-ai-dsh-aig-model/use-this-package/search-configuration:
+  en: 3e1d60bfb7caf83c
+  zh: d61e0d00ef792636
+/deepseek-ai-dsh-aig-model/use-this-package/independent-search-and-fetch-apis:
+  en: 0f3fd70b8b29b06d
+  zh: b058ad490859431b
+/deepseek-ai-dsh-aig-model/understand-the-implementation:
+  en: 3013ffa7fa493637
+  zh: 2c18375679598664
+/deepseek-ai-dsh-aig-model/verification:
+  en: bb8feecfaa5e912b
+  zh: 0e72cecfdce47f19
+/deepseek-ai-dsh-aig-model/further-exploration:
+  en: f9309521f6378a86
+  zh: 0ad4d21c2bcb70f8
+/deepseek-ai-dsh-aig-model/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-aig-model/model-experience/authenticated-conversation-requests:
+  en: dced28070b3ef7c8
+  zh: 4f6d7396daa679c4
+/deepseek-ai-dsh-aig-model/model-experience/authenticated-conversation-requests/what-the-model-sees:
+  en: d64a477062720b54
+  zh: 77b448c89a6b8d12
+/deepseek-ai-dsh-aig-model/model-experience/authenticated-conversation-requests/token-effect:
+  en: 81a143dea3962b83
+  zh: 8a4795ceb6ea72ab
+/deepseek-ai-dsh-aig-model/model-experience/authenticated-conversation-requests/kv-cache-effect:
+  en: e668f8888254f7eb
+  zh: 2eb3713208297ef3
+/deepseek-ai-dsh-aig-model/model-experience/account-messages-search-requests:
+  en: 7f064a8082699895
+  zh: 92fde4b78a4dc9e9
+/deepseek-ai-dsh-aig-model/model-experience/account-messages-search-requests/what-the-model-sees:
+  en: 340ab12431dad811
+  zh: 82bc8a0e2768bf2f
+/deepseek-ai-dsh-aig-model/model-experience/account-messages-search-requests/token-effect:
+  en: b66b945cf2a34ad1
+  zh: 778ec0694a654bab
+/deepseek-ai-dsh-aig-model/model-experience/account-messages-search-requests/kv-cache-effect:
+  en: 0792db0e6461b2f1
+  zh: 0a78437d36792785
+/deepseek-ai-dsh-aig-model/model-experience/direct-search-and-fetch-requests:
+  en: 1b7ec8351a57ffd0
+  zh: 5c559351884a80b8
+/deepseek-ai-dsh-aig-model/model-experience/direct-search-and-fetch-requests/what-the-model-sees:
+  en: 6803307795c47369
+  zh: aed476801a55251e
+/deepseek-ai-dsh-aig-model/model-experience/direct-search-and-fetch-requests/token-effect:
+  en: 34dbae927cad79c2
+  zh: f6c25f089c31f0f3
+/deepseek-ai-dsh-aig-model/model-experience/direct-search-and-fetch-requests/kv-cache-effect:
+  en: 8ecbc2050ef29cb0
+  zh: 14e459deb602990f
+/deepseek-ai-dsh-aig-model/known-limitations-and-deferred-work:
+  en: bc590d7763995773
+  zh: 493efc26b8a4e027
+/deepseek-ai-dsh-aig-model/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

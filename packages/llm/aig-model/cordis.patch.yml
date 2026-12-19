@@ -1,0 +1,29 @@
+# The XinZhi launcher validates this non-secret deployment document before boot.
+# Apply after the native product bundles and before profile and user overlays.
+- id: llm-deepseek-account
+  disabled: true
+
+- id: web-search-deepseek
+  disabled: true
+
+# Independent Search and Fetch await the platform gateway's complete protocol.
+- id: web-deepseek-api
+  disabled: true
+
+# Model requests carry their necessary Messages body; local Session logs stay local.
+- id: session-log-deepseek
+  disabled: true
+
+- id: agent-default-model
+  config: !!js |
+    ({ provider: 'deepseek-account', model: JSON.parse(process.env.DSH_XINZHI_DESKTOP_CONFIG ?? '{}').defaultModel })
+
+- insert:
+    - id: aig-model
+      name: '@deepseek-ai/dsh-aig-model'
+      config: !!js |
+        (() => { const deployment = JSON.parse(process.env.DSH_XINZHI_DESKTOP_CONFIG ?? '{}'); return { ...deployment.model, defaultModel: deployment.defaultModel } })()
+    - id: aig-search
+      name: '@deepseek-ai/dsh-aig-model/search'
+      config: !!js |
+        JSON.parse(process.env.DSH_XINZHI_DESKTOP_CONFIG ?? '{}').search

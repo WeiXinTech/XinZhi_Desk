@@ -1,0 +1,19 @@
+{
+  "mandatory": {
+    "code": 40005,
+    "data": {
+      "show_content": {
+        "title": "客户端需要更新",
+        "detail": "请更新心织后继续使用。更新失败时可重试，或打开下载页面重新安装。"
+      },
+      "desktop_app_link": "https://app.example.com/desktop"
+    }
+  },
+  "noForce": {
+    "code": 0,
+    "data": {
+      "biz_code": 0,
+      "biz_data": null
+    }
+  }
+}

@@ -1,0 +1,4 @@
+- menu "模型":
+  - group "心织":
+    - text: 心织
+    - menuitemradio "自动路由模型" [checked]

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "XinZhi モデル",
+    "description": "XinZhi アカウントのモデルと検索を、ネイティブの DeepSeek プロトコル経由で利用します。"
+  }
+}

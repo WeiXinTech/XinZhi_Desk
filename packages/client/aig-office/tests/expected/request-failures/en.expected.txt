@@ -1,0 +1,8 @@
+This turn failedSign in to XinZhi, then try this request again.ACCOUNT_SIGN_IN_REQUIRED
+Task stoppedThis task stopped because you signed out of XinZhi.ACCOUNT_SIGNED_OUT
+Task stoppedThe application exited before this turn finished. The turn stopped; unfinished tool outcomes are unknown.
+This turn failedThe available quota is insufficient. Check your personal quota or contact your organization administrator.QUOTA
+This turn failedThe available quota is insufficient. Check your personal quota or contact your organization administrator.ACCOUNT_QUOTA
+This turn failedAccount authentication failed. Sign in to XinZhi again.AUTH
+This turn failedserver-safe-messageSCOPE_DENIED
+This turn failedserver-safe-message

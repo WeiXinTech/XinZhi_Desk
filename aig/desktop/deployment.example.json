@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "platform": {
+    "platformOrigin": "https://accounts.example.invalid",
+    "inferenceOrigin": "https://inference.example.invalid",
+    "inferencePaths": [
+      "/v1/messages",
+      "/v1/files",
+      "/v1/files/*",
+      "/gateway/search/v1/messages"
+    ]
+  },
+  "model": {
+    "baseURL": "https://inference.example.invalid",
+    "models": [{ "id": "replace-with-approved-chat-model" }]
+  },
+  "search": {
+    "aig": {
+      "baseURL": "https://inference.example.invalid/gateway/search/v1",
+      "model": "replace-with-approved-search-model"
+    }
+  },
+  "defaultModel": "replace-with-approved-chat-model"
+}

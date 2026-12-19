@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>心织</title>
+  <defs>
+    <mask id="weave-gap" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <rect width="64" height="64" fill="white"/>
+      <path d="M32 49 49 32C56 25 55 18 49 15S39 15 35 19L21 33" fill="none" stroke="black" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <g fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 49 15 32C8 25 9 18 15 15S25 15 29 19L43 33" stroke="#3565d8" mask="url(#weave-gap)"/>
+    <path d="M32 49 49 32C56 25 55 18 49 15S39 15 35 19L21 33" stroke="#e98562"/>
+  </g>
+</svg>

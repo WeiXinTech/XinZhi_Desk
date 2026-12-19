@@ -1,0 +1,87 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "lib/types"
+  },
+  "include": [
+    "src"
+  ],
+  "references": [
+    {
+      "path": "../../../vendor/cordis"
+    },
+    {
+      "path": "../../../vendor/loader"
+    },
+    {
+      "path": "../../../vendor/schemastery"
+    },
+    {
+      "path": "../../credentials/aig-platform"
+    },
+    {
+      "path": "../../core/agent"
+    },
+    {
+      "path": "../../core/agent-default-model"
+    },
+    {
+      "path": "../../credentials/credentials"
+    },
+    {
+      "path": "../llm"
+    },
+    {
+      "path": "../llm-deepseek"
+    },
+    {
+      "path": "../llm-deepseek-account"
+    },
+    {
+      "path": "../../core/session"
+    },
+    {
+      "path": "../../web/web"
+    },
+    {
+      "path": "../../web/web-deepseek-api"
+    },
+    {
+      "path": "../../web/web-search-deepseek"
+    },
+    {
+      "path": "../../identity/anonymous-user-id"
+    },
+    {
+      "path": "../deepseek-llm-api-extensions"
+    },
+    {
+      "path": "../../fs/fs"
+    },
+    {
+      "path": "../../settings/settings"
+    },
+    {
+      "path": "../../util/values"
+    },
+    {
+      "path": "../../boot/app-boot"
+    },
+    {
+      "path": "../../session/session-log-deepseek"
+    },
+    {
+      "path": "../../api/session-controller/tsconfig.host.json"
+    },
+    {
+      "path": "../../session/session-projection"
+    },
+    {
+      "path": "../../core/system-prompt"
+    },
+    {
+      "path": "../../compaction/compaction"
+    }
+  ]
+}

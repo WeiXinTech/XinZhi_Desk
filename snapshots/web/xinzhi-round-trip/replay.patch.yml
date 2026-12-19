@@ -1,0 +1,11 @@
+# Replay substitutes the platform model plugin for this office/UI scenario.
+# Platform/account lifecycle, search, office branding, persona, and native tools stay real; BYO stays disabled.
+# installLlmReplay registers deepseek-account after the real Loader settles.
+- id: aig-model
+  disabled: true
+
+# Restore the shipped platform default above the scaffold's native replay default.
+# Keep the native BYO adapters disabled above the scaffold's replay registration.
+- id: agent-default-model
+  config: !!js |
+    ({ provider: 'deepseek-account', model: JSON.parse(process.env.DSH_XINZHI_DESKTOP_CONFIG ?? '{}').defaultModel })

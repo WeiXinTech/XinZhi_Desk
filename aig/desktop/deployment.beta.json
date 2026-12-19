@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "platform": {
+    "platformOrigin": "https://beta-app.weixintech.com",
+    "inferenceOrigin": "https://beta-app.weixintech.com",
+    "inferencePaths": [
+      "/v1/messages",
+      "/v1/files",
+      "/v1/files/*",
+      "/gateway/search/v1/messages",
+      "/v1/tools/search",
+      "/v1/tools/fetch"
+    ],
+    "usageUrl": "/aigongzuotai/credits"
+  },
+  "model": {
+    "baseURL": "https://beta-app.weixintech.com",
+    "models": [{ "id": "aig-default", "inputModalities": ["text", "image"] }]
+  },
+  "search": {
+    "aig": {
+      "baseURL": "https://beta-app.weixintech.com/gateway/search/v1",
+      "model": "aig-search",
+      "api": {
+        "baseURL": "https://beta-app.weixintech.com/v1/tools",
+        "searchEnabled": true,
+        "fetchEnabled": true
+      }
+    }
+  },
+  "defaultModel": "aig-default"
+}
